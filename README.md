@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="assets/banner-github.png"
+       width="100%"
+       alt="Chevesade - Design, Code and Innovation">
+</div>
+
 # ¡Hola! Soy Chevesade 👋
 
 🎨 Diseñadora Gráfica | 💻 Desarrolladora de Software en formación | 🚀 Apasionada por la Tecnología
