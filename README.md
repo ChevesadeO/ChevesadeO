@@ -4,63 +4,43 @@
 
 # ¡Hola! Soy Chevesade 👋
 
-🎨 Diseñadora Gráfica | 💻 Desarrolladora de Software en formación | 🚀 Apasionada por la Tecnología
+🎨 Diseñadora Gráfica | 💻 Desarrolladora de Software | 🚀 Tech Enthusiast
 
-Soy diseñadora gráfica y estudiante de cuarto año de la Licenciatura en Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá (UTP), Centro Regional de Colón.
+Estudiante de cuarto año de la **Licenciatura en Desarrollo y Gestión de Software en la Universidad Tecnológica de Panamá (UTP)**.
 
-Me apasiona la intersección entre el diseño, la tecnología y la innovación. Creo que el desarrollo de software va más allá de escribir código: consiste en transformar ideas en soluciones funcionales, intuitivas y con propósito.
+Me apasiona combinar creatividad, diseño y tecnología para transformar ideas en soluciones digitales funcionales, intuitivas e innovadoras.
 
-Mi experiencia combina el pensamiento creativo del diseño gráfico con la lógica y el análisis del desarrollo de software. Esta perspectiva multidisciplinaria me permite abordar proyectos desde diferentes ángulos, prestando atención tanto a la experiencia visual como a la arquitectura y funcionalidad de las soluciones.
-
-💡 Áreas de interés
-
-- Desarrollo de aplicaciones web y de escritorio.
+### 💡 Áreas de interés
+- Desarrollo Web Full Stack.
 - Diseño UI/UX e identidad visual.
-- Desarrollo Backend y Frontend.
-- Administración y gestión de proyectos tecnológicos.
 - Inteligencia Artificial y Machine Learning.
-- Ciberseguridad y protección de la información.
-- Bases de datos y arquitectura de software.
-- Automatización y transformación digital.
+- Ciberseguridad.
+- Arquitectura y gestión de software.
 
-🛠️ Tecnologías y herramientas
+### 🛠️ Tecnologías y herramientas
 
-**Lenguajes de programación**
-Python/Java/JavaScript/PHP/HTML5/CSS3
+**Lenguajes:** Python · Java · JavaScript · PHP · HTML5 · CSS3
 
-**Frameworks y tecnologías**
-Django/React/Reflex/Bootstrap/Tailwind CSS
+**Frameworks:** Django · React · Reflex · Laravel · Bootstrap · Tailwind CSS
 
-**Bases de datos**
-MySQL/MariaDB
+**Bases de datos:** MySQL · MariaDB
 
-**Herramientas de desarrollo**
-Visual Studio Code/Git & GitHub/XAMPP/Docker/Raspberry Pi
+**Herramientas:** Git · GitHub · VS Code · Docker · XAMPP · Raspberry Pi
 
-**Diseño y creatividad**
-Adobe Photoshop/Adobe Illustrator/Canva/Figma
+**Diseño:** Photoshop · Illustrator · Canva · Figma
 
-**Diseño de interfaces y experiencias digitales**
+### 🚀 Actualmente
+- Desarrollando aplicaciones y soluciones web.
+- Explorando inteligencia artificial y nuevas tecnologías.
+- Construyendo proyectos que integran diseño y desarrollo de software.
 
-🚀 Actualmente trabajando en
+### 🌱 Mi filosofía
 
-- Desarrollo de aplicaciones y plataformas web.
-- Proyectos académicos orientados a resolver problemas reales.
-- Integración de tecnologías de inteligencia artificial.
-- Exploración de arquitecturas de software y buenas prácticas de desarrollo.
-- Proyectos que conectan creatividad, diseño y tecnología.
+*El diseño me enseñó a imaginar soluciones; la programación me dio las herramientas para construirlas.*
 
-🌱 **Mi filosofía**
+### 📫 Conectemos
 
-Aprender constantemente, experimentar, construir y mejorar.
-
-Me interesa desarrollar soluciones tecnológicas que no solo funcionen, sino que también sean útiles, accesibles y estén diseñadas pensando en las personas.
-
-El diseño me enseñó a imaginar soluciones; la programación me dio las herramientas para construirlas.
-
-📫 **Conectemos**
-
-Estoy abierta a colaborar en proyectos tecnológicos, creativos y de innovación, compartir conocimientos y seguir creciendo dentro de la comunidad de desarrollo de software.
+Abierta a colaborar en proyectos tecnológicos, creativos y de innovación. Siempre aprendiendo, experimentando y construyendo.
 
 ⭐ *Gracias por visitar mi perfil. ¡Siempre hay algo nuevo por aprender y construir!*
 
